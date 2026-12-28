@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 清理助手"
+  short_description: "检查本地占用，按需清理归档会话和缓存，保护项目与重要文件"
+  default_prompt: "请用 $codex-cleaner 检查本地占用，预览可清理的归档会话和受保护的文件。"
